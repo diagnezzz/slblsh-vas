@@ -23,8 +23,7 @@
 
 ![Uploading image.png…]()
 ![Uploading image.png…]()
-короче так вот делаем делаем
-льльлььльллььллnjxksbdhjdjxnxbdjkx
+короче так вот делаем делаемацацаца
 ьшоььвлчдвжвдлсдслалалла
 hdjdndhjxjxhnbhnтаоаллалаjijj
 кйцфнруцеуацацацацацацццрcljcjxkdkdnjxjcпзаажладпж
