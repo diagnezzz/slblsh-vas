@@ -128,7 +128,8 @@ def delete_post(request, post_id):
     if request.method == 'POST':
         post.delete()
         return redirect('blog:profile', username=request.user.username)
-    return render(request, 'blog/create.html', {'form': PostForm(instance=post)})
+    form = PostForm(instance=post)
+    return render(request, 'blog/create.html', {'form': form})
 
 
 @login_required

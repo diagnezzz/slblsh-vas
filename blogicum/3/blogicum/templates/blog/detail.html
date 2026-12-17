@@ -17,6 +17,8 @@
           <small>
             {% if not post.is_published %}
               <p class="text-danger">Пост снят с публикации админом</p>
+            {% elif not post.category %}
+              <p class="text-danger">Категория удалена. Выберите другую, чтобы вернуть пост в ленту.</p>
             {% elif not post.category.is_published %}
               <p class="text-danger">Выбранная категория снята с публикации админом</p>
             {% endif %}
